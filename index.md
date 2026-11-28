@@ -4,7 +4,7 @@
 > ## My server will have downtime sometimes
 > It's selfhosted, so it will go down now and then. If messages or files won't send, wait a bit and try again later.
 
-I'm deleting all my other socials , ill selfhost one instead. No number or email needed. Server is routed though Tor, so there's one extra app to install. Add my servers first and me second, otherwise your chat won't go through them.
+I'm deleting all my socials ,and selfhost my own chat instead yipe. No number or email needed. Server is routed though Tor, so there's one extra app to install. Add my servers first and me second, otherwise your chat won't go through them.
 
 ## 1. Install two apps
 
