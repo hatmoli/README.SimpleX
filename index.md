@@ -37,7 +37,7 @@ Your menus might not match mine exactly, look for the same words.
 
 ## 4. Add me
 
-My link is the long .onion one i sent to you. Tap or copy and paste it with the + Button In SimpleX then wait for me to accept.
+My link is the long .onion one i sent to you. Copy and paste it with the + Button In SimpleX then wait for me to accept.
 
 ## 5. Set a passcode (recommended)
 
